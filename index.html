@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personnel Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Personnel Information</h1>
+
+  <!-- Form -->
+  <form id="personnelForm">
+    <input type="text" id="id" placeholder="ID" required>
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="text" id="surname" placeholder="Surname" required>
+    <input type="text" id="trid" placeholder="TR ID" required>
+    <input type="text" id="phone" placeholder="Phone Number" required>
+    <button type="submit">Add</button>
+    <button type="button" id="updateBtn" disabled>Update</button>
+  </form>
+
+  <!-- Search -->
+  <input type="text" id="search" placeholder="Search by Name or ID">
+
+  <!-- Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Surname</th>
+        <th>TR ID</th>
+        <th>Phone</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="personnelTable">
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
